@@ -1,0 +1,6 @@
+{
+  "name": "The Raymond Shop — Khader Nawaz Khan Road, Nungambakkam",
+  "description": "Premium readymade formal menswear and bespoke custom tailoring at The Raymond Shop on Khader Nawaz Khan Road, Nungambakkam, Chennai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
